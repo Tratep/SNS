@@ -1,0 +1,48 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - navigation [ref=e2]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - link "BMI Tracker" [ref=e7] [cursor=pointer]:
+          - /url: /
+        - generic [ref=e8]:
+          - link "Home" [ref=e9] [cursor=pointer]:
+            - /url: /
+          - link "Dashboard" [ref=e10] [cursor=pointer]:
+            - /url: /dashboard
+          - link "Calculator" [ref=e11] [cursor=pointer]:
+            - /url: /calculator
+      - generic [ref=e13]:
+        - generic [ref=e14]: Hi, Focus User 683
+        - button "Sign out" [ref=e16]
+  - main [ref=e17]:
+    - generic [ref=e19]:
+      - generic [ref=e20]:
+        - heading "Sign in to your account" [level=2] [ref=e21]
+        - paragraph [ref=e22]:
+          - text: Or
+          - link "create a new account" [ref=e23] [cursor=pointer]:
+            - /url: /register
+      - generic [ref=e24]:
+        - generic [ref=e25]:
+          - generic [ref=e26]:
+            - generic [ref=e27]: Email address
+            - textbox "Email address" [ref=e28]
+          - generic [ref=e29]:
+            - generic [ref=e30]: Password
+            - textbox "Password" [ref=e31]
+        - button "Sign in" [ref=e33]
+      - generic [ref=e35]:
+        - img [ref=e37]
+        - generic [ref=e39]:
+          - paragraph [ref=e40]: "Demo Account Credentials:"
+          - generic [ref=e41]:
+            - paragraph [ref=e42]: "Email: demo@example.com"
+            - paragraph [ref=e43]: "Password: password123"
+  - contentinfo [ref=e44]: 67162110436-0
+  - button "Open Next.js Dev Tools" [ref=e50] [cursor=pointer]:
+    - img [ref=e51]
+  - alert [ref=e54]
+```

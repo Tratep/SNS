@@ -67,3 +67,6 @@
     - [x] Add error boundary pages (error.tsx).
 - [x] **5.3 Testing**
     - [x] Manual testing of User Flow.(Register -> Calculate -> View Report).
+    - [x] Automated E2E Testing with Playwright (5 cases).
+    - [x] Setup UI Testing focus mode for Login/BMI.
+    - [x] Add Demo Credentials display on Login page.
